@@ -12,5 +12,5 @@ I'm an **AI Python Developer** with a background in Process Automation (RPA) and
 - Working as an **AI Developer**, building intelligent solutions.
 - Advocating for accessible, open, and ethical technology.
 
-### 📫 Let's connect
+### Let's connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorrojasmunoz/)
