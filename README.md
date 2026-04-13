@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Víctor 👋
 
-<!--
-**vicrojassmunoz/vicrojassmunoz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **AI Python Developer** with a background in Process Automation (RPA) and Computer Vision. I'm passionate about continuous learning, optimizing workflows, and writing code that makes life easier. 
 
-Here are some ideas to get you started:
+### Stack & Tools
+* **AI & Data:** Python, LangChain, LangGraph, Ollama, Pandas, Hugging Face, OpenAI AP, SentenceTransformers
+* **Backend:** FastAPI, Pydantic, Seaborn. Selenium, Gradio, StreamLit
+* **DevOps & Ecosystem:** Git, `uv`, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to right now
+- Wrapping up my academic journey to solidify my technical foundations.
+- Working as an **AI Developer**, building intelligent solutions.
+- Advocating for accessible, open, and ethical technology.
+
+### 📫 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorrojasmunoz/)
